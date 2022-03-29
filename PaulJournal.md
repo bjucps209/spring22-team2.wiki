@@ -1,0 +1,1 @@
+This is Paul's journal. Don't touch
