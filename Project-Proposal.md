@@ -11,7 +11,7 @@ Each level will consist of a map with many segments. Each new segment of the map
 * Moving the mouse will cause the player to aim in the direction of the cursor.
 
 ### Point System:
-Points are granted for defeating enemies and time taken to finish each level.
+Points are granted for defeating enemies and based on the time taken to finish each level.
 
 ### Difficulty Levels:
 Before the game starts the player will select a difficulty level.
