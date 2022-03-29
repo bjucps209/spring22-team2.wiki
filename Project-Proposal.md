@@ -1,5 +1,5 @@
 # Introduction
-We are creating a top down pseudo-RPG fighter game. Move through various different levels as -circle guy- in search of -final treasure- while trying to attack the dreaded polygons. Fight your way to -the final treasure-, collecting items, skills and powerups as you go. Defeat the enemies -and collect the treasure to win-. 
+Welcome to the world of Cutting Corners, a top-down pseudo-RPG fighter game. Guide time traveler The Rounded through various different levels in time in search of the greatest pot pie, all while surviving the dreaded polygons. Fight or flight your way to pie paradise, collecting items, skills, and powerups as you go. Defeat those in your way and find the perfect pie to win. 
 
 # Details
 ## Game Play
@@ -24,7 +24,7 @@ The game will function on Windows 10. When the game starts, a title screen will 
 ![IMG_4631](https://user-images.githubusercontent.com/98173710/160705428-77225fab-604e-406e-8928-438b57eb7f94.jpg)
 
 # Features
-## B Features (Basic features)
+## B Features (Basic functionality)
 * Title Screen
 * About Screen
 * Settings screen
