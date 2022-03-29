@@ -1,5 +1,3 @@
-# **Project Proposal**
-
 # Introduction
 We are creating a top down pseudo-RPG fighter game. Move through various different levels as -circle guy- in search of -final treasure- while trying to attack the dreaded polygons. Fight your way to -the final treasure-, collecting items, skills and powerups as you go. Defeat the enemies -and collect the treasure to win-. 
 
