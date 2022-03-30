@@ -39,13 +39,13 @@ The game will function on Windows 10. When the game starts, a title screen will 
 * Basic Gameplay
 
 ## A Features (Additional features)
-* Collectable items and equipment
 * Powerups providing various effect
 * Unlockable skills
 * Engaging combat (-Enemy tracking, Animated combat-)
-* Multiple types of enemies (-Fast,slow-/-Ranged,Melee-)
+* Multiple types of enemies (-Fast, slow-/-Ranged, Melee-)
 
 ## Extra Credit Features
 * Easter Eggs
 * Hidden Levels
 * Tutorial
+* Collectable items and equipment (-Sword, Shield, Magic Staff, Mace etc.-)
