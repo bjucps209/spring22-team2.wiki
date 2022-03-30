@@ -1,5 +1,5 @@
 # Introduction
-Welcome to the world of Cutting Corners, a top-down pseudo-RPG fighter game. Guide the time traveler Cirkyle, The Rounded through various different levels in time in search of the greatest pot pie, all while surviving the dreaded polygons. Fight or flight your way to pie paradise, collecting items, skills, and powerups as you go. Defeat those in your way and find the perfect pie to win. 
+Welcome to the world of Cutting Corners, a top-down pseudo-RPG fighter game. Guide the time traveler Cirkyle, The Rounded, through various different levels in time in search of the greatest pot pie, all while surviving the dreaded polygons. Fight or flight your way to pie paradise, collecting items, skills, and powerups as you go. Defeat those in your way and find the perfect pie to win. 
 
 # Details
 ## Game Play
