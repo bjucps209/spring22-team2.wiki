@@ -49,7 +49,7 @@ The game will function on Windows 10. When the game starts, a title screen will 
 * Hidden Levels
 * Tutorial
 * Collectable items and equipment (-Sword, Shield, Magic Staff, Mace, Bow, etc...-)
-1. Sword - Melee, medium damage (basic weapon)
+  * Sword - Melee, medium damage (basic weapon)
 2. Magic Staff - Ranged, inaccurate, high damage (rare)
 3. Mace - Melee, high damage
 4. Bow - Ranged, accurate, medium damage
