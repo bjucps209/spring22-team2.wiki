@@ -51,5 +51,5 @@ The game will function on Windows 10. When the game starts, a title screen will 
 * Collectable items and equipment (-Sword, Shield, Magic Staff, Mace, Bow, etc...-)
   * Sword - Melee, medium damage (basic weapon)
   * Magic Staff - Ranged, inaccurate, high damage (rare)
-  * Mace - Melee, high damage
+  * Mace - Melee, slow, high damage
   * Bow - Ranged, accurate, medium damage
