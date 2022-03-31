@@ -43,9 +43,7 @@ The game will function on Windows 10. When the game starts, a title screen will 
   * Health Regeneration
   * Speed Increase
   * Damage Buff
-* Engaging combat
-  * Enemy Tracking Across Screens
-  * Animated Combat
+* Animated Combat
 * Multiple types of enemies
   * Magic, Ranged
   * Slow, Tank, High damage
@@ -55,6 +53,7 @@ The game will function on Windows 10. When the game starts, a title screen will 
 * Easter Eggs
 * Hidden Levels
 * Tutorial
+* Enemy Tracking Across Screens
 * Unlockable skills
 * Collectable items and equipment
   * Sword - Melee, medium damage (basic weapon)
