@@ -60,3 +60,9 @@ The game will function on Windows 10. When the game starts, a title screen will 
   * Magic Staff - Ranged, inaccurate, high damage (rare)
   * Mace - Melee, slow, high damage
   * Bow - Ranged, accurate, medium damage
+
+# Member Responsibilities
+* Ethan - Auxiliary Screens/Sprites
+* Paul - Serialization
+* Seth - Level Builder
+* Tripp - Basic Game Play
