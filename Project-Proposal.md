@@ -40,14 +40,22 @@ The game will function on Windows 10. When the game starts, a title screen will 
 
 ## A Features (Additional features)
 * Powerups providing various effect
-* Unlockable skills
-* Engaging combat (-Enemy tracking, Animated combat-)
-* Multiple types of enemies (-Fast, slow-/-Ranged, Melee-)
+  * Health Regeneration
+  * Speed Increase
+  * Damage Buff
+* Engaging combat
+  * Enemy Tracking Across Screens
+  * Animated Combat
+* Multiple types of enemies
+  * Magic, Ranged
+  * Slow, Tank, High damage
+  * Fast, Low damage
 
 ## Extra Credit Features
 * Easter Eggs
 * Hidden Levels
 * Tutorial
+* Unlockable skills
 * Collectable items and equipment
   * Sword - Melee, medium damage (basic weapon)
   * Magic Staff - Ranged, inaccurate, high damage (rare)
