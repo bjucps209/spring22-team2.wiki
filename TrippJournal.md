@@ -1,3 +1,3 @@
 |Date|Task Accomplished|Time Spent|
 |---|-------------|---|
-|March 31|Made this table|0 hours|
+|April 1|Laid base code for model classes|2 hours|
