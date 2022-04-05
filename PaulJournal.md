@@ -1,1 +1,5 @@
-This is Paul's journal. Don't touch
+Time Log:
+|----------|----------|---------|
+| Date | Time Spent | Topic |
+| 3/31/22 | :35  | Discussed Roles |
+| 4/1/22 | :15 | Cloned repo/compiled code|
