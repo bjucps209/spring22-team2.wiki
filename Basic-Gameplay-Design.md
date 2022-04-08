@@ -1,5 +1,5 @@
-The game runs on a model-view design. The model is separated into several sections, including total world, entities in that world, especially the player. Each of the entities have some sort of state machine which designates how they move, as well as moving and standing animations. 
-The key classes are below:
+The game runs on a model-view design. The model is separated into several sections, including total world, entities in that world, especially the player. Each of the entities have some sort of state machine which designates how they move, as well as moving and standing animations. \n
+The key classes are below:\n
 [World](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/World.java)
 [Level](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Level.java)
 [Screen](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Screen.java)
