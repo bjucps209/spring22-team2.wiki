@@ -14,3 +14,17 @@ Object (and Entity, Item, etc)
 
 
 (Note: difficulties with adding my files have arisen, may not be fixed by 4/9)
+
+**Current Save File Design**
+```
+Level Meta Data
+Screen
+  Background
+  Item
+    Coords
+  Entities
+    randomlyPlacedBool
+    Coords
+  Object
+    Coords
+```
