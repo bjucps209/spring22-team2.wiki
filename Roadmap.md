@@ -5,7 +5,7 @@
 |April 7|Worked on View| 2.5 hours|
 
 |Feature|Type|Assignee|Status|
-|---|-------------|---|
+|---|-------------|---|---|
 |Title Screen|Required|Ethan Collins|Done|
 |Scoring System|Required|Tripp Lawrence|Not Done|
 |Base Map|Required|Tripp Lawrence|Done|
@@ -15,7 +15,7 @@
 
 #Beta  
 |Feature|Type|Assignee|Status|
-|---|-------------|---|
+|---|-------------|---|---|
 |Sound effects|Required|Tripp Lawrence|Not Done|
 |About Screen|Required|Ethan Collins|Not Done|
 |Settings Screen|Required|Ethan Collins|Not Done|
@@ -29,7 +29,7 @@
 
 #Release Candidate  
 |Feature|Type|Assignee|Status|
-|---|-------------|---|
+|---|-------------|---|---|
 |Animated Combat|Required|Tripp Lawrence|Not Done|
 |All Levels|Required|Seth Meyer|Not Done|
 |Hidden Levels|Not Required|Seth Meyer|Not Done|
@@ -40,5 +40,5 @@
 
 #Final Release  
 |Feature|Type|Assignee|Status|
-|---|-------------|---|
+|---|-------------|---|---|
 |Bug Fixes|Required|Everyone|Not Done|
