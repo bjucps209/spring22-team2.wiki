@@ -1,5 +1,5 @@
 The file format we will use for saving the state of the game and all it's components will be a binary file.
-Each object will have it's own serialize/deserialize method to read/write data to/from a binary file.
+Each object will have it's own serialize/deserialize method to read/write data from/to a binary file.
 The binary file will be saved with the following format:
 ```
 currentLevel
