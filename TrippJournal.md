@@ -5,3 +5,4 @@
 |April 7|Worked on View| 2.5 hours|
 |April 8|Game Specification|1.5 Hours|
 |April 8|Worked on Movement|1 Hour|
+|April 9|Keyboard Inputs|30 Minutes|
