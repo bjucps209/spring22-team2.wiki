@@ -19,6 +19,7 @@ Object (and Entity, Item, etc)
 ```
 Level global data
 Screens
+  String ID ("0,0,0")
   Background
   Items
     coords
