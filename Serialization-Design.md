@@ -18,6 +18,7 @@ Ex.
   * screens = the list of screens the level has (Screen[][])
 <br>
 A small snippet from an example binary file would be the following:
+
 ```
 1
  7
@@ -27,3 +28,4 @@ A small snippet from an example binary file would be the following:
  3
  4
 ```
+
