@@ -3,7 +3,7 @@ The key classes are below:
 [World](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/World.java)  
 [Level](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Level.java)  
 [Screen](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Screen.java)  
-[Entity](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Entity.java)
+[Entity](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Entity.java)  
 [Player](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Player.java)  
 [Enemy](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Enemy.java)  
 and [Item](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/Item.java)  
