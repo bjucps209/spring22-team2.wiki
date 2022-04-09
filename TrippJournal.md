@@ -6,3 +6,4 @@
 |April 8|Game Specification|1.5 Hours|
 |April 8|Worked on Movement|1 Hour|
 |April 9|Keyboard Inputs|30 Minutes|
+|April 9|Player Movement|2 Hours|
