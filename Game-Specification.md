@@ -25,8 +25,9 @@ Each level will consist of a map with many segments (an example is included belo
 ## Death:
 When the player reaches 0 Health, the will die and be sent back to the beginning of the game.
 
-##Assests:
+##Assets:
 A large portion of the assets were designed by Ethan Collins. The full collection can be found below.
+[Media File](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/media)
 
 ## Basic Controls:
 * The WASD keys will move that player in the up, left, down and right directions respectively.
