@@ -12,6 +12,6 @@ currentLevel
 ```
 Where each variable corresponds to the variables of the object.
 ex.
-currentLevel = The world's currentLevel variable
- totalEnemies = the currentLevel's totalEnemies variable
+* currentLevel = The world's currentLevel variable
+ * totalEnemies = the currentLevel's totalEnemies variable
 and so on...
