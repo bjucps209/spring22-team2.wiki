@@ -2,13 +2,10 @@ The Level building implements a model/view design with a binary format for a sav
 
 The primary model classes include:
 
-DataManager (main)
-
-CCFileReader
-
-DataCache
-
-LocalArea
+* DataManager (main)
+* CCFileReader
+* DataCache
+* LocalArea
 
 Object (and Entity, Item, etc)
 
