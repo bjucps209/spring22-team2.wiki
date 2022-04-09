@@ -4,15 +4,26 @@ The binary file will be saved with the following format:
 currentLevel
  totalEnemies
  screens
+   entities
  currentScreen
  currentRow
  currentCol
- currentLevel
 ...and so on
 ```
 Where each variable corresponds to the variables of the object. <br>
 <br>
 Ex.
-* currentLevel = The world's currentLevel variable
-  * totalEnemies = the currentLevel's totalEnemies variable
-and so on...
+* currentLevel = The world's currentLevel variable (int)
+  * totalEnemies = the currentLevel's totalEnemies variable (int)
+  * screens = the list of screens the level has (Screen[][])
+<br>
+A small snippet from an example binary file would be the following:
+```
+1
+ 7
+ screen1
+   {entity1 , entity2, ... }
+ 2
+ 3
+ 4
+```
