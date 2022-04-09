@@ -1,4 +1,4 @@
-#Alpha
+#Alpha  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|
 |Title Screen|Required|Ethan Collins|Done|
@@ -8,7 +8,7 @@
 |Dynamic Entities|Required|Tripp Lawrence|Not Done|
 |Basic Attacking|Required|Tripp Lawrence|Not Done|
 
-#Beta
+#Beta  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|
 |Sound effects|Required|Tripp Lawrence|Not Done|
@@ -22,7 +22,7 @@
 |Powerups|Required|Tripp Lawrence|Not Done|
 |Multiple Enemies|Required|Tripp Lawrence|Not Done|
 
-#Release Candidate
+#Release Candidate  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|
 |Animated Combat|Required|Tripp Lawrence|Not Done|
@@ -33,7 +33,7 @@
 |Unlockable Skills|Not Required|Ethan Collins|Not Done|
 |Collectible Items|Not Required|Tripp Lawrence/Seth Meyer|Not Done|
 
-#Final Release
+#Final Release  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|
 |Bug Fixes|Required|Everyone|Not Done|
