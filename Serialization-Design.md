@@ -8,7 +8,7 @@ currentLevel
  currentRow
  currentCol
  currentLevel
-...
+...and so on
 ```
 Where each variable corresponds to the variables of the object. <br>
 ex.
