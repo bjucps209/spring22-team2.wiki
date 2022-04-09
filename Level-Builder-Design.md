@@ -17,7 +17,7 @@ Object (and Entity, Item, etc)
 
 **Current Save File Design**
 ```
-Level Meta Data
+Level global data
 Screens
   Background
   Items
