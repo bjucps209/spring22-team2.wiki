@@ -22,7 +22,7 @@ Ex.
 A small snippet from an example binary file would be the following:
 
 ```
-SaveGame.dat
+//SaveGame.dat
 
 1
  7
