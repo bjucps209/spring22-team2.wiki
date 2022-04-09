@@ -1,1 +1,51 @@
-This is our document
+# Introduction
+Welcome to the world of Cutting Corners, a top-down pseudo-RPG fighter game. Guide the time traveler Cirkyle, The Rounded (Depicted below), through various different levels in time in search of the greatest pot pie, all while surviving the dreaded polygons. Fight or flight your way to pie paradise, collecting items, skills, and powerups as you go. Defeat those in your way and find the perfect pie to win. 
+## CirKyle
+![Cirkyle v1](https://user-images.githubusercontent.com/98173710/162551920-24097c3b-efca-48e0-b1e6-4474e70c4f4d.png)
+
+# Details
+## Game Play
+Each level will consist of a map with many segments (an example is included below). Each new segment of the map will contain some enemies which can be fought using the mouse or avoided. One of the segments will contain a boss (depicted below), which once defeated will grant access to the next level. Points and experience are granted from defeating enemies (depicted below), and when enough experience is earned, skill points are awarded, which may be spent on unlocking new skills. 
+
+### Segment example
+![medievalfourway](https://user-images.githubusercontent.com/98173710/162551937-d83cb264-22c4-49f8-aae2-50fd4798d5a7.png)
+
+### Bosses
+![cube](https://user-images.githubusercontent.com/98173710/162552210-e00443b1-6e8f-4685-9ad3-e99ede1b4c99.png)
+![pyramidboss](https://user-images.githubusercontent.com/98173710/162552215-d450a74e-e0ba-4722-bdad-fe27e324413f.png)
+![dodeca](https://user-images.githubusercontent.com/98173710/162552213-391b992f-c979-4d90-b8a2-e1b8d5b09122.png)
+![evil](https://user-images.githubusercontent.com/98173710/162552232-c2ff2fd7-ebab-4cc8-a639-43ae87d2656c.png)
+
+### Enemies
+![square](https://user-images.githubusercontent.com/98173710/162551971-1c7f253e-ad29-4338-a473-95da427dc0c7.png)
+![triangle](https://user-images.githubusercontent.com/98173710/162551974-7f900bce-9d1a-4108-872d-7da0e15c486d.png)
+![hexagon](https://user-images.githubusercontent.com/98173710/162551980-e9501454-a419-4601-81b5-da8d315e37b0.png)
+![octagon](https://user-images.githubusercontent.com/98173710/162552207-c628afc0-aa44-4528-9f4d-ebea1d9ae17a.png)
+
+## Death:
+When the player reaches 0 Health, the will die and be sent back to the beginning of the game.
+
+##Assests:
+A large portion of the assets were designed by Ethan Collins. The full collection can be found below.
+
+## Basic Controls:
+* The WASD keys will move that player in the up, left, down and right directions respectively.
+* The Spacebar will use the currently equipped item. 
+* Left clicking will cause the player to attack with the currently held weapon.
+* Moving the mouse will cause the player to aim in the direction of the cursor.
+
+## Point System:
+Points are granted for defeating enemies and based on the time taken to finish each level.
+
+## Difficulty Levels:
+Before the game starts the player will select a difficulty level.
+This will determine how much damage is done by each enemy as well as the speed and health of each enemy.
+
+## Cheat Mode:
+When the cheat mode is active, the player will not take any damage.
+
+## Level Design:
+The Level Designer will allow the user to create their own custom set of levels, segment by segment. Once at least one full level has been created by the user (It must include at least 1 segment, and exactly 1 boss), they will be able to play their levels by setting the Campaign option in Settings to 'User Levels' before starting the game. 
+
+### Technical Aspects:
+The game will function on Windows 10. When the game starts, a title screen will appear with options to access the Help, Settings and About screens. The title screen will also include a button to begin the game with the current settings.
