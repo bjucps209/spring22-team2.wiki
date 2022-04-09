@@ -21,11 +21,11 @@ Level global data
 Screens
   Background
   Items
-    coords (for each)
+    coords
   Entities
-    coords (for each)
+    coords 
   randomlyPlaced
   Object
-    coords (for each)
+    coords
   Misc
 ```
