@@ -1,6 +1,6 @@
 The file format we will use for saving the state of the game and all it's components will be a binary file. <br>
 Each object will have it's own serialize/deserialize method to read/write data from/to a binary file. <br>
-The binary file will be saved with the following format: <br>
+The binary file will be saved with the following format/order: <br>
 ```
 currentLevel
  totalEnemies
