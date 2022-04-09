@@ -3,14 +3,12 @@ The Level building implements a model/view design with a binary format for a sav
 The Level builder will allow the user to define object, entity, and item locations either specifically or randomly, to specify the screen background, and to place the player. It will also the user to specify any entrances to other levels, or place bosses. Depending on how the game develops, the ability to define the spawn state of certain enemies will be added as well, which can include a multitude of functions.
 
 The primary model classes include:
-* DataManager (main)
-* CCFileReader
-* DataCache
-* LocalArea
-* Object (and Entity, Item, etc)
+* [DataManager (main)](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/LvLBuilderStuff/LBModel/DataManager.java)
+* [CCFileReader](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/LvLBuilderStuff/LBModel/CCFileReader.java)
+* [DataCache](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/LvLBuilderStuff/LBModel/DataCache.java)
+* [LocalArea](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/LvLBuilderStuff/LBModel/LocalArea.java)
+* [Object (and Entity, Item, etc)](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/LvLBuilderStuff/LBModel/Object.java)
 * Other classes based on the main program
-
-(Note: difficulties with adding my files have arisen, may not be fixed before 4/9)
 
 **Current Save File Design:**
 ```
