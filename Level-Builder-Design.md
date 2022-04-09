@@ -36,7 +36,7 @@ Screens
         - [String] "0,0,0":
            -[String] "background":
            -[String] "items":
-              -[String] mcguffin:
+              -[String] "mcguffin":
                  [double] 1.0
                  [double] 5.3
               - null
