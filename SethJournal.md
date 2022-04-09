@@ -9,3 +9,4 @@
 | -^- | STD | 30 min |
 | 4/7/2022 |  Program Wiki | 30 min |
 | 4/8/2022 | Program Wiki | 2 hr |
+| A day of Sort | Construction Discussion |  40-60 min |
