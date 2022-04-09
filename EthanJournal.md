@@ -19,6 +19,6 @@
 ## 2022/04/07
 * 2hrs 45min spent making game assets
 
-##2022/04/08
+## 2022/04/08
 * 3hrs 35 min spent making game assets
 * 1hr 25 min spent writing documentation
