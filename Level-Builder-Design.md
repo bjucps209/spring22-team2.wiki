@@ -8,7 +8,7 @@ The primary model classes include:
 * [DataCache](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/LvLBuilderStuff/LBModel/DataCache.java)
 * [LocalArea](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/LvLBuilderStuff/LBModel/LocalArea.java)
 * [Object (and Entity, Item, etc)](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/LvLBuilderStuff/LBModel/Object.java)
-* Other classes based on the main program
+* Other classes based on the main program (To be determined)
 
 **Current Save File Design:**
 ```
