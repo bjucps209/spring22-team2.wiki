@@ -11,7 +11,7 @@ currentLevel
  currentCol
 ...and so on
 ```
-Where each variable corresponds to the variables of the object.
+Where each variable corresponds to the variables of the object:
 <br>
 <br>
 Ex.
@@ -22,6 +22,8 @@ Ex.
 A small snippet from an example binary file would be the following:
 
 ```
+SaveGame.dat
+
 1
  7
  screen1
