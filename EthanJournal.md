@@ -1,5 +1,7 @@
 # A record of my contributions:
 
+## Current Time Spent: 16hrs 20 min
+
 ## 2022/03/31:
 * 1hr 15 min spent coding auxiliary screens
 * 45 min spent during team meeting.
@@ -13,3 +15,10 @@
 ## 2022/04/05
 * 1hr 45 min spent coding auxiliary screens
 * 25 min spent making game assets
+
+## 2022/04/07
+* 2hrs 45min spent making game assets
+
+##2022/04/08
+* 3hrs 35 min spent making game assets
+* 1hr 25 min spent writing documentation
