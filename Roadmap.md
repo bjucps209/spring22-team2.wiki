@@ -1,5 +1,6 @@
 #Alpha
 |Feature|Type|Assignee|Status|
+|---|-------------|---|
 |Title Screen|Required|Ethan Collins|Done|
 |Scoring System|Required|Tripp Lawrence|Not Done|
 |Base Map|Required|Tripp Lawrence|Done|
@@ -8,6 +9,8 @@
 |Basic Attacking|Required|Tripp Lawrence|Not Done|
 
 #Beta
+|Feature|Type|Assignee|Status|
+|---|-------------|---|
 |Sound effects|Required|Tripp Lawrence|Not Done|
 |About Screen|Required|Ethan Collins|Not Done|
 |Settings Screen|Required|Ethan Collins|Not Done|
@@ -20,6 +23,8 @@
 |Multiple Enemies|Required|Tripp Lawrence|Not Done|
 
 #Release Candidate
+|Feature|Type|Assignee|Status|
+|---|-------------|---|
 |Animated Combat|Required|Tripp Lawrence|Not Done|
 |All Levels|Required|Seth Meyer|Not Done|
 |Hidden Levels|Not Required|Seth Meyer|Not Done|
@@ -29,4 +34,6 @@
 |Collectible Items|Not Required|Tripp Lawrence/Seth Meyer|Not Done|
 
 #Final Release
+|Feature|Type|Assignee|Status|
+|---|-------------|---|
 |Bug Fixes|Required|Everyone|Not Done|
