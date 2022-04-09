@@ -1,6 +1,6 @@
 * [Project Proposal](https://github.com/bjucps209/spring22-team2/wiki/Project-Proposal)
 * [Game Specification Document](https://github.com/bjucps209/spring22-team2/wiki/Game-Specification)
-* Road Map
+* [Road Map](https://github.com/bjucps209/spring22-team2/wiki/Roadmap)
 # Design Documents
 * [Serialization Design](https://github.com/bjucps209/spring22-team2/wiki/Serialization-Design)
 * [High Score Design](https://github.com/bjucps209/spring22-team2/wiki/High-Score-Design)
