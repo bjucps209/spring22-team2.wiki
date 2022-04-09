@@ -10,8 +10,8 @@ currentLevel
  currentLevel
 ...
 ```
-Where each variable corresponds to the variables of the object.
-#### ex.
+Where each variable corresponds to the variables of the object. <br>
+ex.
 * currentLevel = The world's currentLevel variable
- * totalEnemies = the currentLevel's totalEnemies variable
+  *totalEnemies = the currentLevel's totalEnemies variable
 and so on...
