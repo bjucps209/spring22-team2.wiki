@@ -1,9 +1,4 @@
-|Date|Task Accomplished|Time Spent|
-|---|-------------|---|
-|April 1|Laid base code for model classes|2 hours|
-|April 7|Basic Constructors and Methods| 1 hour|
-|April 7|Worked on View| 2.5 hours|
-
+# Alpha
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
 |Title Screen|Required|Ethan Collins|Done|
@@ -13,7 +8,7 @@
 |Dynamic Entities|Required|Tripp Lawrence|Not Done|
 |Basic Attacking|Required|Tripp Lawrence|Not Done|
 
-#Beta  
+# Beta  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
 |Sound effects|Required|Tripp Lawrence|Not Done|
@@ -27,7 +22,7 @@
 |Powerups|Required|Tripp Lawrence|Not Done|
 |Multiple Enemies|Required|Tripp Lawrence|Not Done|
 
-#Release Candidate  
+# Release Candidate  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
 |Animated Combat|Required|Tripp Lawrence|Not Done|
@@ -38,7 +33,7 @@
 |Unlockable Skills|Not Required|Ethan Collins|Not Done|
 |Collectible Items|Not Required|Tripp Lawrence/Seth Meyer|Not Done|
 
-#Final Release  
+# Final Release  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
 |Bug Fixes|Required|Everyone|Not Done|
