@@ -1,5 +1,5 @@
 The file format we will use for saving the state of the game and all it's components will be a binary file.
-The binary file will save with the following format:
+The binary file will be saved with the following format:
 ```
 currentLevel
  totalEnemies
