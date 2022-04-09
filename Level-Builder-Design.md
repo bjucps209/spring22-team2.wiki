@@ -20,11 +20,12 @@ Object (and Entity, Item, etc)
 Level Meta Data
 Screen
   Background
-  Item
-    Coords
+  Items
+    coords (for each)
   Entities
-    randomlyPlacedBool
-    Coords
+    coords (for each)
+  randomlyPlaced
   Object
-    Coords
+    coords (for each)
+  Misc
 ```
