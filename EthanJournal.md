@@ -22,3 +22,6 @@
 ## 2022/04/08
 * 3hrs 35 min spent making game assets
 * 1hr 25 min spent writing documentation
+
+## 2022/04/09
+* 1hr 15 min spent coding auxiliary screens
