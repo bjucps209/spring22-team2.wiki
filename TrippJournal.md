@@ -7,3 +7,4 @@
 |April 8|Worked on Movement|1 Hour|
 |April 9|Keyboard Inputs|30 Minutes|
 |April 9|Player Movement|2.25 Hours|
+|April 10|Multi-Screen Movement|2.5 Hours|
