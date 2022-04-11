@@ -5,16 +5,27 @@ Welcome to the world of Cutting Corners, a top-down pseudo-RPG fighter game. Gui
 
 # Details
 ## Game Play
-Each level will consist of a map with many segments (an example is included below). Each new segment of the map will contain some enemies which can be fought using the mouse or avoided. One of the segments will contain a boss (depicted below), which once defeated will grant access to the next level. Points and experience are granted from defeating enemies (depicted below), and when enough experience is earned, skill points are awarded, which may be spent on unlocking new skills. 
+Each level will consist of a map with many segments (an example is included below). Each new segment of the map will contain some enemies which can be fought using the mouse or avoided. One of the segments will contain a boss (depicted below in static and attacking forms), which once defeated will grant access to the next level. Points and experience are granted from defeating enemies (depicted below), and when enough experience is earned, skill points are awarded, which may be spent on unlocking new skills. 
 
 ### Segment example
 ![medievalfourway](https://user-images.githubusercontent.com/98173710/162551937-d83cb264-22c4-49f8-aae2-50fd4798d5a7.png)
 
 ### Bosses
 ![cube](https://user-images.githubusercontent.com/98173710/162552210-e00443b1-6e8f-4685-9ad3-e99ede1b4c99.png)
+![cubeslide](https://user-images.githubusercontent.com/98173710/162808965-d15cf63f-68dc-4405-a061-2eacfd524c40.gif)
+![cubeexpand](https://user-images.githubusercontent.com/98173710/162808969-b2194810-abb4-4db8-9be5-71244256fdbc.gif)
+![cubeslam](https://user-images.githubusercontent.com/98173710/162808973-badd43ea-f210-4ee3-a482-62221b1d1048.gif)
 ![pyramidboss](https://user-images.githubusercontent.com/98173710/162552215-d450a74e-e0ba-4722-bdad-fe27e324413f.png)
+![pyramidfloat](https://user-images.githubusercontent.com/98173710/162809035-f0bd9f24-62be-461a-931d-f5c4404f9bbb.gif)
+![pyramidspike](https://user-images.githubusercontent.com/98173710/162809037-60dd8c23-1147-45e9-9a4b-f005bc92a9f0.gif)
+![pyramindbounce](https://user-images.githubusercontent.com/98173710/162809038-d48d4f8c-9b04-4993-9f34-0feb5686eb4f.gif)
 ![dodeca](https://user-images.githubusercontent.com/98173710/162552213-391b992f-c979-4d90-b8a2-e1b8d5b09122.png)
+![dodecabig](https://user-images.githubusercontent.com/98173710/162808858-1c346f08-751c-4617-99d7-8a2fc5a209b2.gif)
+![dodecadown](https://user-images.githubusercontent.com/98173710/162808862-478168dc-e8db-41d6-8928-f290c6c8270c.gif)
+![dodecaspin](https://user-images.githubusercontent.com/98173710/162808864-3b362a06-0e09-4879-b723-9b60ac53abcf.gif)
 ![evil](https://user-images.githubusercontent.com/98173710/162552232-c2ff2fd7-ebab-4cc8-a639-43ae87d2656c.png)
+
+
 
 ### Enemies
 ![square](https://user-images.githubusercontent.com/98173710/162551971-1c7f253e-ad29-4338-a473-95da427dc0c7.png)
