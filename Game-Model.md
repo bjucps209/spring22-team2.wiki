@@ -217,6 +217,58 @@ Methods:
 * obstacleInPath(): checks if the enemy is about to run into an obstacle
 * changeDirection(): changes the direction of the enemy based on its position relative to the player whenever the enemy leaves a cell
 
+## Triangle
+* Most basic enemy, wields a spear; inherits from enemy
+
+Constants:
+
+* weapon: triangle weapon, a spear
+
+Methods:
+
+* Triangle(): constructor for triangle
+* sizeToStats(): converts supplied size parameter to stats
+* performAttack(): executes performAttack() on the weapon it wields
+
+## Square
+* Second most basic enemy, wields a mace; inherits from enemy
+
+Constants:
+
+* weapon: square weapon, a mace
+
+Methods:
+
+* Square(): constructor for square
+* sizeToStats(): converts supplied size parameter to stats
+* performAttack(): executes performAttack() on the weapon it wields
+
+## Hexagon
+* Least basic enemy, wields a magic staff; inherits from enemy
+
+Constants:
+
+* weapon: hexagon weapon, a magic staff
+
+Methods:
+
+* Hexagon(): constructor for hexagon
+* sizeToStats(): converts supplied size parameter to stats
+* performAttack(): executes performAttack() on the weapon it wields
+
+## Octagon
+* Second least basic enemy, wields a battle axe; inherits from enemy
+
+Constants:
+
+* weapon: octagon weapon, a battel axe
+
+Methods:
+
+* Octagon(): constructor for Octagon
+* sizeToStats(): converts supplied size parameter to stats
+* performAttack(): executes performAttack() on the weapon it wields
+
 ## Player
 The main character which the user manipulates throughout the game; inherits from entity
 
