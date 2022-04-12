@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/bjucps209/spring22-team2/main/Game%20Model%20(2).png)
+![](https://raw.githubusercontent.com/bjucps209/spring22-team2/main/Game%20Model%20(3).png)
 
 ## World
 The singleton that holds all levels in the game model and updates all entities within. One of two central classes in the game model.
@@ -495,13 +495,13 @@ keeps track of health, strength, speed, and any additions or subtractions from t
 
 Variables:
 
-strength: integer value of how much damage each attack should do
-health: integer value of how much damage an entity can take before death
-speed: integer value of how far an entity moves each frame
+* strength: integer value of how much damage each attack should do
+* health: integer value of how much damage an entity can take before death
+* speed: integer value of how far an entity moves each frame
 
 Methods:
 
-Stats(): constructor for stats
-getStrength(): returns strength
-getHealth(): returns health
-getSpeed(): returns speed
+* Stats(): constructor for stats
+* getStrength(): returns strength
+* getHealth(): returns health
+* getSpeed(): returns speed
