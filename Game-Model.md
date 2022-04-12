@@ -213,11 +213,32 @@ Methods:
 * Item(): constructor for the item
 
 ## UseableItem
-Items which are used by the player for their effects, essentially powerups; inherits from Item
+Items which are used by the player, but contain a duration, essentially powerups; inherits from Item
 
 Variables:
 
+* useCount: integer which tells how many uses an item has
+* duration: integer which tells how long its buffs last
+* buffs: boost the user's strength, health, speed in some linear combination for some length of time
 
+Methods:
+
+* UseableItem(): constructor for UseableItem
+* use(): activates the item's effects, begins a timer until the effects end, decrements the item's useCount by one, if it reaches 0 deletes the item
+
+## Equipment
+Class of items which have more permanent effects; inherits from Item
+
+Variables:
+
+* type: which EquipentType the equipment is
+* buffs: how the equipment affects the bearing entity's strenght, speed, health
+
+Methods:
+
+* Equipment(): constructor for the equipment
+* applyBuffs(): applies the status boosts to whichever entity bears the equipment
+* performAttack(): deals damage according to the descendant equipment's Overriding method
 
 ## Enemy
 Collection of all entities that oppose the player throughout the game; inherits from entity
