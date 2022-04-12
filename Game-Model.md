@@ -61,3 +61,54 @@ Methods:
 
 ## Screen
 The object containing all that is displayed to the View at any given time
+
+Variables:
+
+* grid: the Array[][] of cells in each screen that tells whether an obstacle, enemy, player, or nothing is there
+* entities: tells which entities inhabit the screen at any given time
+* location: gives the screen's location within the world and its level (row, column, level)
+* left: screen immediately to the screen's left
+* right: screen immediately to the screen's right
+* up: screen immediately above the screen
+* down: screen immediately below the screen 
+* rand: Random object to populate the grid with obstacles
+
+Methods:
+
+* Screen(): constructor for the screen
+* getLeft(): returns left
+* getRight(): returns right
+* getUp(): returns up
+* getDown(): returns down
+* getLocation(): returns location
+* randomize(): randomly places obstacles in the screen
+* addEnemyGroup(): adds an entire group of enemies to entities
+* addEntity(): adds a single entity to entities
+* findObstacles(): returns all obstacles in the screen
+* removePlayer(): removes the player from the current screen, returns the player that was removed
+
+## Location
+Gives the unique ID of each screen in each level
+
+Variables:
+
+* row: row in the imaginary Array[][] of screens in each level
+* col: column in the imaginary Array[][] of screens in each level
+* level: home level of each screen
+
+Methods:
+
+* Location(): constructor for Location
+* getRow(): returns row
+* setRow(): sets row to the passed param
+* getCol(): returns col
+* setCol(): sets col to the passed param
+* getLevel(): returns level
+* setLevel(): sets level to the passed param
+
+## ScreenObserver
+Observer to update the View in the case of a change to the model
+
+Methods:
+
+* Initialize(): Method inside the view to be indirectly executed my the model
