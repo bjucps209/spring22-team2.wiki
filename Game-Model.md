@@ -112,3 +112,84 @@ Observer to update the View in the case of a change to the model
 Methods:
 
 * Initialize(): Method inside the view to be indirectly executed my the model
+
+## Cell
+Used by model to represent hitboxes for attacking and collisions
+
+Enums:
+
+* empty: nothing occupies this cell
+* rock: a rock occupies this cell
+* tree: a tree occupies this cell
+* plant: a plant occupies this cell
+* enemy: an enemy occupies this cell
+
+## Direction
+Used by enemies to represent where they face in pathfinding
+
+enums:
+
+* up: object faces up
+* down: object faces down
+* right: object faces right
+* left: object faces left
+
+## Obstacle
+used by View to display obstacles from the model to itself
+
+Variables:
+
+* row: row location in the screen's grid
+* col: column location in the screen's grid
+* type: Cell type of the cell
+
+Methods:
+
+* Obstacle(): constructor of obstacle
+* getX(): returns X interpretation of col
+* getY(): returns Y interpretation of row
+* getImage(): returns Image interpretation of type
+
+## Coordinates
+* Utilized by all entities to represent their location within their home screen
+
+Properties:
+
+* xCoord: property that represents the entity's x location within its screen
+* yCoord: property that represents teh entity's y location within its screen
+
+Methods:
+
+* Coordinates(): constructor of Coordinates
+* randomCoordinates(): randomizes the creation of coordinates
+* getXCoord(): returns the integer value of the property xCoord
+* getYCoord(): returns the integer value of the property yCoord
+* setxCoord(): sets the integer value of the property xCoord to the passed param
+* setyCoord(): sets the integer value of the property yCoord to the passed param
+* addXCoord(): adds the passed param to the integer value of the xCoord
+* subXCoord(): subtracts the passed param to the integer value of the xCoord
+* addYCoord(): adds the passed param to the integer value of the yCoord
+* subYCoord(): subtracts the passed param to the integer value of the yCoord
+* getXProperty(): returns xCoord
+* getYProperty(): returns yCoord
+
+## Entity
+Overarching ancestor class of all that populates the World, its levels, and their screens
+
+Variables:
+
+* image: View representation of the model object
+* coordinates: represents the x and y coordinates of the entity
+
+Methods:
+
+* Entity(): constructor for the entity
+* performMovement(): moves every entity according to its own Overriding method
+* getX(): returns integer value of xCoord in coordinates
+* getY(): returns integer value of yCoord in coordinates
+* getXProperty(): returns xCoord in coordinates
+* getYProperty(): returns yCoord in coordinates
+* getImage(): returns image
+
+## Enemy
+Collection of all entities that oppose the player throughout the game
