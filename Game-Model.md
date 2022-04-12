@@ -506,3 +506,13 @@ Methods:
 * getStrength(): returns strength
 * getHealth(): returns health
 * getSpeed(): returns speed
+  
+## Design Review
+2022/04/12 3:00pm - Ethan Collins
+Recommended adjustments:
+* Change CellType values to: OBSTACLE, EMPTY, ENEMY
+* Add booleans isPaused and cheatMode to World to have easy access to those states when necessary
+* Add Integers points, experience and skillPoints to Player to track their score, as well as experience/skillPoints for purposes of unlocking skills
+* Add performAttack3 to each of the bosses
+* Remove Obstacle class as it is redundant to the OBSTACLE CellType
+* Check with Dr. Schaub about including indictors for visibility, variable types and method parameters/returns
