@@ -1,4 +1,4 @@
-Time Log: <br>
+## Time Log: <br>
 Total Hours: **3:50**
 | Date: | Time Spent: (hrs) | Topic: |
 |:----------:|:----------:|:---------:|
