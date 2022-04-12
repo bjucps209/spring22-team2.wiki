@@ -303,7 +303,7 @@ Methods:
 * checkIfHit(): checks if the swing is inside a hittable entity's hitbox
 
 ## Player
-The main character which the user manipulates throughout the game and keyboard inputs; inherits from entity
+The main character which the user manipulates throughout the game and with keyboard inputs; inherits from entity
 
 Variables:
 
