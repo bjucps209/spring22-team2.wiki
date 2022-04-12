@@ -10,4 +10,4 @@
 | 4/7/2022 |  Program Wiki | 30 min |
 | 4/8/2022 | Program Wiki | 1 hr |
 | A day of Sort | Construction Discussion |  40 min |
-| Total|  5 hours | |
+| Total| | 5 hours |
