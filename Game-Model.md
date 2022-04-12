@@ -42,7 +42,7 @@ Variables:
 
 Methods:
 
-Level(): Level * constructor
+* Level(): Level constructor
 * setObserver(): sets the passed ScreenObserver to the observer variable
 * findScreen(): finds the screen with the given row and column parameters
 * placeEntity(): places the entity in the screen with the given row, column
