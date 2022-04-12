@@ -192,7 +192,7 @@ Methods:
 * getImage(): returns image
 
 ## Enemy
-Collection of all entities that oppose the player throughout the game
+Collection of all entities that oppose the player throughout the game; inherits from entity
 
 Variables:
 
@@ -218,4 +218,38 @@ Methods:
 * changeDirection(): changes the direction of the enemy based on its position relative to the player whenever the enemy leaves a cell
 
 ## Player
-The main character which the user manipulates throughout the game
+The main character which the user manipulates throughout the game; inherits from entity
+
+Variables:
+
+* inventory: array of all items the player holds
+* equipedItem: single selected item the player has
+* armor: whatever armor the player has selected to wear
+* stats: the speed, strength, and health of the player
+* playerImage: image of the player displayed to the View
+* keys: arraylist of all keys currently pressed
+
+Methods:
+
+* Player(): constructor of the player
+* addKey(): adds a key to keys
+* removeKey(): removes a key from the keys
+* getKeysSize(): returns the number of keys in keys
+* performMovement(): overriden method of entity, calls keyPressed() if keys.size() > 0
+* keyPressed(): uses keys to control player movement
+* CheckifOutOfBounds(): checks if the player has gone off screen, to call the next screen
+* performAttack(): called whenever the mouse is clicked, calls the performAttack() method of whatever item the player holds
+
+## PlayerRelation
+Used by all enemies to determine where they are in relation to the player on the current screen
+
+Variables:
+
+* xDifference: difference between the enemy's xCoord and the player's
+* yDifference: difference between teh enemy's yCoord and the player's
+* distance: actual distance between the enemy and the player
+* player: which player object the PlayerRelation object references
+
+Methods:
+
+* PlayerRelation(): constructor of the PlayerRelation
