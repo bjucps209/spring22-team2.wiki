@@ -240,6 +240,47 @@ Methods:
 * applyBuffs(): applies the status boosts to whichever entity bears the equipment
 * performAttack(): deals damage according to the descendant equipment's Overriding method
 
+## EquipmentType
+what descendant class each equipment falls into
+
+Enums:
+
+* ARMOR
+* MELEE_WEAPON
+* RANGED_WEAPON
+
+## Armor
+Class of equipment worn by entities for its buffs; inherits from Equipment
+
+Methods:
+
+* Armor(): constructor for armor
+
+## MeleeWeapon
+Class of equipment used as a Player's or Enemy's selected item to deal damage to others through swinging; inherits from Equipment
+
+Variables:
+
+* range: how long the radius of the created swing is
+
+Methods:
+
+* MeleeWeapon(): constructor of the melee weapon
+* performAttack(): creates a swing object at the coordinates of the performing entity with inherent damage
+
+## RangedWeapon
+Class of equipment used as a Player's or Enemy's selected item to deal damage to others through projectiles; inherits from Equipment
+
+Variables:
+
+* range: how far the created projectile will go
+* projectileType: which projectile the weapon creates
+
+Methods:
+
+* RangedWeapon(): constructor for the ranged weapon
+* performAttack(): constructs a projectile based on projectileType and range
+
 ## Enemy
 Collection of all entities that oppose the player throughout the game; inherits from entity
 
@@ -265,6 +306,16 @@ Methods:
 * complexMovement(): occurs if the enemy is in "charging mode"
 * obstacleInPath(): checks if the enemy is about to run into an obstacle
 * changeDirection(): changes the direction of the enemy based on its position relative to the player whenever the enemy leaves a cell
+
+## EnemyState
+What state each enemy is in at any time, used for the movement of each enemy state machine
+
+Enums:
+
+* stunned
+* patrolling
+* attacking
+* charging
 
 ## Triangle
 Most basic enemy, wields a spear; inherits from enemy
@@ -317,6 +368,57 @@ Methods:
 * Octagon(): constructor for Octagon
 * sizeToStats(): converts supplied size parameter to stats
 * performAttack(): executes performAttack() on the weapon it wields
+
+## Boss
+Most difficult enemy type, basically larger more complex regular enemies; inherits from enemy
+
+Variables:
+
+* weapon: changes with each boss shape
+
+Methods:
+
+* Boss(): constructor for Boss
+* performAttack1(): executes its first attack
+* performAttack2(): executes its second attack 
+
+## Pyramid
+Triangle Boss; inherits from boss
+
+Methods:
+* performAttack1(): Overrides Boss method
+* performAttack2(): Overrides Boss method
+
+## Cube
+Square Boss; inherits from boss
+
+Methods:
+* performAttack1(): Overrides Boss method
+* performAttack2(): Overrides Boss method
+
+## Dodecahedron
+Most powerful polyhedron Boss; inherits from boss
+
+Methods:
+* performAttack1(): Overrides Boss method
+* performAttack2(): Overrides Boss method
+
+## Circle
+Most powerful Boss; inherits from boss
+
+Methods:
+* performAttack1(): Overrides Boss method
+* performAttack2(): Overrides Boss method
+
+## ProjectileType
+which type of projectile is created
+
+Enums:
+
+* arrow
+* magicBlast
+* fireball
+* bullet
 
 ## Projectile
 Moves in a straight line along a specified range at a specified speed. Carries damage from a ranged weapon to its target; inherits from entity
