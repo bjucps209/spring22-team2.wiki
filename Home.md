@@ -6,7 +6,7 @@
 * [Serialization Design](https://github.com/bjucps209/spring22-team2/wiki/Serialization-Design)
 * [High Score Design](https://github.com/bjucps209/spring22-team2/wiki/High-Score-Design)
 * [Level Builder Design](https://github.com/bjucps209/spring22-team2/wiki/Level-Builder-Design)
-* [Game Object Model Design](https://github.com/bjucps209/spring22-team2/wiki/Basic-Gameplay-Design)
+* [Game Object Model Design](https://github.com/bjucps209/spring22-team2/wiki/Game-Model)
 # Project Journals
 * [Ethan's Journal](https://github.com/bjucps209/spring22-team2/wiki/EthanJournal)
 * [Paul's Journal](https://github.com/bjucps209/spring22-team2/wiki/PaulJournal)
