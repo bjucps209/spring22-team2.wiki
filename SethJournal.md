@@ -8,6 +8,6 @@
 | 4/7/2022 | STD | 20 min |
 | -^- | STD | 30 min |
 | 4/7/2022 |  Program Wiki | 30 min |
-| 4/8/2022 | Program Wiki | 1 hr |
+| 4/8/2022 | Program Wiki | 45 hr |
 | A day of Sort | Construction Discussion |  40 min |
 | Total| | 5 hours |
