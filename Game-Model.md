@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/bjucps209/spring22-team2/main/Game%20Model.png)
+![](https://raw.githubusercontent.com/bjucps209/spring22-team2/main/Game%20Model%20(1).png)
 
 ## World
 The singleton that holds all levels in the game model
