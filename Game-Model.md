@@ -211,6 +211,7 @@ Variable:
 Methods:
 
 * Item(): constructor for the item
+* performAction(): performs an item's designated function
 
 ## UseableItem
 Items which are used by the player, but contain a duration, essentially powerups; inherits from Item
@@ -224,7 +225,7 @@ Variables:
 Methods:
 
 * UseableItem(): constructor for UseableItem
-* use(): activates the item's effects, begins a timer until the effects end, decrements the item's useCount by one, if it reaches 0 deletes the item
+* performAction(): activates the item's effects, begins a timer until the effects end, decrements the item's useCount by one, if it reaches 0 deletes the item
 
 ## Equipment
 Class of items which have more permanent effects; inherits from Item
@@ -238,7 +239,7 @@ Methods:
 
 * Equipment(): constructor for the equipment
 * applyBuffs(): applies the status boosts to whichever entity bears the equipment
-* performAttack(): deals damage according to the descendant equipment's Overriding method
+* performAction(): deals damage according to the descendant equipment's Overriding method
 
 ## EquipmentType
 what descendant class each equipment falls into
@@ -266,7 +267,7 @@ Variables:
 Methods:
 
 * MeleeWeapon(): constructor of the melee weapon
-* performAttack(): creates a swing object at the coordinates of the performing entity with inherent damage
+* performAction(): creates a swing object at the coordinates of the performing entity with inherent damage
 
 ## RangedWeapon
 Class of equipment used as a Player's or Enemy's selected item to deal damage to others through projectiles; inherits from Equipment
@@ -279,7 +280,7 @@ Variables:
 Methods:
 
 * RangedWeapon(): constructor for the ranged weapon
-* performAttack(): constructs a projectile based on projectileType and range
+* performAction(): constructs a projectile based on projectileType and range
 
 ## Enemy
 Collection of all entities that oppose the player throughout the game; inherits from entity
