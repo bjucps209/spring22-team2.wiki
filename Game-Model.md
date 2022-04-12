@@ -196,26 +196,26 @@ Collection of all entities that oppose the player throughout the game
 
 Variables:
 
-homeScreen: screen an enemy currently inhabits
-cellWithin: cell an enemy currently inhabits
-size: determines the speed, strength, and health of each enemy
-sides: determines which polygon each enemy will be
-vision: how far each enemy can see
-stats: speed, strength, and health of each enemy
-type: what each enemy is
-direction: where the enemy is currently facing
-weapon: what weapon the enemy wields
+* homeScreen: screen an enemy currently inhabits
+* cellWithin: cell an enemy currently inhabits
+* size: determines the speed, strength, and health of each enemy
+* sides: determines which polygon each enemy will be
+* vision: how far each enemy can see
+* stats: speed, strength, and health of each enemy
+* type: what each enemy is
+* direction: where the enemy is currently facing
+* weapon: what weapon the enemy wields
 
 Methods:
 
-Enemy(): constructor for enemy
-PlayerInVision(): checks if the player is within the distance vision
-generateEnemy(): creates an enemy based on the supplied size and sides parameters
-cellWithin(): checks which cell the enemy is currently within
-performMovement(): unique method of movement called on all entities, state machine that utilizes enemyState
-complexMovement(): occurs if the enemy is in "charging mode"
-obstacleInPath(): checks if the enemy is about to run into an obstacle
-changeDirection(): changes the direction of the enemy based on its position relative to the player whenever the enemy leaves a cell
+* Enemy(): constructor for enemy
+* PlayerInVision(): checks if the player is within the distance vision
+* generateEnemy(): creates an enemy based on the supplied size and sides parameters
+* cellWithin(): checks which cell the enemy is currently within
+* performMovement(): unique method of movement called on all entities, state machine that utilizes enemyState
+* complexMovement(): occurs if the enemy is in "charging mode"
+* obstacleInPath(): checks if the enemy is about to run into an obstacle
+* changeDirection(): changes the direction of the enemy based on its position relative to the player whenever the enemy leaves a cell
 
 ## Player
 The main character which the user manipulates throughout the game
