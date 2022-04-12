@@ -191,6 +191,34 @@ Methods:
 * getYProperty(): returns yCoord in coordinates
 * getImage(): returns image
 
+## DroppedItem
+Counterpart of item class distributed within the screens, level, world, and shown on the View; inherits from entity
+
+Variables:
+* unDroppedItem: item counterpart of DroppedItem
+
+Methods:
+* pickUp(): appends the chosen item to the player's inventory, and removes it from the World
+
+## Item
+Useable functions within the gamespace utilized by enemies and players
+
+Variable:
+
+* name: string representation of the item
+* cooldown: how long before it can be used again
+
+Methods:
+
+* Item(): constructor for the item
+
+## UseableItem
+Items which are used by the player for their effects, essentially powerups; inherits from Item
+
+Variables:
+
+
+
 ## Enemy
 Collection of all entities that oppose the player throughout the game; inherits from entity
 
