@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/bjucps209/spring22-team2/main/Game%20Model%20(3).png)
+![](https://raw.githubusercontent.com/bjucps209/spring22-team2/main/Game%20Model%20(4).png)
 
 ## World
 The singleton that holds all levels in the game model and updates all entities within. One of two central classes in the game model.
