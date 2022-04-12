@@ -31,33 +31,33 @@ The other central class of the game model. Displays all the player will interact
 
 Variables:
 
-screens: this holds an arraylist of screens which the player travels between.
-totalEnemies: holds an arraylist of enemies within each level
-currentScreen: screen that the player currently inhabits
-currentRow: row of the currentScreen in the imaginary Array[][] of screens
-currentCol: column of the currentScreen in the imaginary Array[][] of screens
-currentLevel: level that the player is on
-observer: ScreenObserver used to update the View whenever player enters a new screen
-rand: Random object used to generate screen obstacles
+* screens: this holds an arraylist of screens which the player travels between.
+* totalEnemies: holds an arraylist of enemies within each level
+* currentScreen: screen that the player currently inhabits
+* currentRow: row of the currentScreen in the imaginary Array[][] of screens
+* currentCol: column of the currentScreen in the imaginary Array[][] of screens
+* currentLevel: level that the player is on
+* observer: ScreenObserver used to update the View whenever player enters a new screen
+* rand: Random object used to generate screen obstacles
 
 Methods:
 
-Level(): Level constructor
-setObserver(): sets the passed ScreenObserver to the observer variable
-findScreen(): finds the screen with the given row and column parameters
-placeEntity(): places the entity in the screen with the given row, column
-goLeft(): sets the currentScreen to the one to its left, updates View
-goRight(): sets the currentScreen to the one to its right, updates View
-goUp(): sets the currentScreen to the one above, updates View
-goDown(): sets the currentScreen to the one below, updates View
-getScreens(): returns screens
-setScreens(): sets screens to passed parameter
-addScreen(): adds the param screen to screens
-getCurrentRow(): returns currentRow
-setCurrentRow(): sets currentRow to the passed param
-getCurrentCol(): returns currentCol
-setCurrentCol(): sets currentCol to the passed param
-getCurrentScreen(): returns currentScreen
+Level(): Level * constructor
+* setObserver(): sets the passed ScreenObserver to the observer variable
+* findScreen(): finds the screen with the given row and column parameters
+* placeEntity(): places the entity in the screen with the given row, column
+* goLeft(): sets the currentScreen to the one to its left, updates View
+* goRight(): sets the currentScreen to the one to its right, updates View
+* goUp(): sets the currentScreen to the one above, updates View
+* goDown(): sets the currentScreen to the one below, updates View
+* getScreens(): returns screens
+* setScreens(): sets screens to passed parameter
+* addScreen(): adds the param screen to screens
+* getCurrentRow(): returns currentRow
+* setCurrentRow(): sets currentRow to the passed param
+* getCurrentCol(): returns currentCol
+* setCurrentCol(): sets currentCol to the passed param
+* getCurrentScreen(): returns currentScreen
 
 ## Screen
 The object containing all that is displayed to the View at any given time
