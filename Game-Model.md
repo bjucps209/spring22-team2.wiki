@@ -218,7 +218,7 @@ Methods:
 * changeDirection(): changes the direction of the enemy based on its position relative to the player whenever the enemy leaves a cell
 
 ## Triangle
-* Most basic enemy, wields a spear; inherits from enemy
+Most basic enemy, wields a spear; inherits from enemy
 
 Constants:
 
@@ -231,7 +231,7 @@ Methods:
 * performAttack(): executes performAttack() on the weapon it wields
 
 ## Square
-* Second most basic enemy, wields a mace; inherits from enemy
+Second most basic enemy, wields a mace; inherits from enemy
 
 Constants:
 
@@ -244,7 +244,7 @@ Methods:
 * performAttack(): executes performAttack() on the weapon it wields
 
 ## Hexagon
-* Least basic enemy, wields a magic staff; inherits from enemy
+Least basic enemy, wields a magic staff; inherits from enemy
 
 Constants:
 
@@ -257,7 +257,7 @@ Methods:
 * performAttack(): executes performAttack() on the weapon it wields
 
 ## Octagon
-* Second least basic enemy, wields a battle axe; inherits from enemy
+Second least basic enemy, wields a battle axe; inherits from enemy
 
 Constants:
 
@@ -269,8 +269,41 @@ Methods:
 * sizeToStats(): converts supplied size parameter to stats
 * performAttack(): executes performAttack() on the weapon it wields
 
+## Projectile
+Moves in a straight line along a specified range at a specified speed. Carries damage from a ranged weapon to its target; inherits from entity
+
+Variables:
+
+* damage: how much health the projectile decrements upon impact with a hitable entity
+* speed: how quickly the projectile moves through its range
+* range: how far the projectile will move
+* width: how wide the margin of error is for damage occurring within an entity's hitbox
+* direction: where the projectile was aimed upon its creation
+
+Methods:
+
+* Projectile(): constructor for the projectile
+* performMovement(): moves in a straight line along its direction at the specified speed, until its range is decremented to 0 or it impacts an entity
+* checkIfHit(): checks if the projectile is inside a hittable entity's hitbox
+
+## Swing
+Moves in a curved path along a specified radius at a specified speed. Carries damage from a melee weapon to its target; inherits from entity
+
+Variables:
+
+* damage: how much health the swing decrements upon impact with a hittable entity
+* speed: how quickly the swing moves through its arc
+* radius: how for out the swing slices
+* arc: how many degrees/radians the swing moves through
+
+Methods:
+
+* Swing(): constructor for the swing
+* performMovement(): moves along a curved path at its specified radius at a specified speed, until the arc is completed
+* checkIfHit(): checks if the swing is inside a hittable entity's hitbox
+
 ## Player
-The main character which the user manipulates throughout the game; inherits from entity
+The main character which the user manipulates throughout the game and keyboard inputs; inherits from entity
 
 Variables:
 
