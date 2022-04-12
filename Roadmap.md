@@ -1,8 +1,8 @@
 # Developer Ownership
 * Basic Game Design - Tripp Lawrence
 * Serialization - Paul Alger
-* Level Builder - Ethan Collins/Seth Meyer
-* Auxiliary Screens - Ethan Collins/Seth Meyer
+* Level Builder - Seth Meyer
+* Auxiliary Screens - Ethan Collins
 
 # Alpha
 |Feature|Type|Assignee|Status|
