@@ -489,3 +489,19 @@ Variables:
 Methods:
 
 * PlayerRelation(): constructor of the PlayerRelation
+
+## Stats
+keeps track of health, strength, speed, and any additions or subtractions from them
+
+Variables:
+
+strength: integer value of how much damage each attack should do
+health: integer value of how much damage an entity can take before death
+speed: integer value of how far an entity moves each frame
+
+Methods:
+
+Stats(): constructor for stats
+getStrength(): returns strength
+getHealth(): returns health
+getSpeed(): returns speed
