@@ -54,3 +54,10 @@ Screens
        - null
      - null
 ```
+
+# Design Review
+2022/04/12 Ethan Collins Recommended adjustments
+* Give a brief description of the layout of the level builder
+* Note the extra details that have been included in [Game Specification](https://github.com/bjucps209/spring22-team2/wiki/Game-Specification)
+* Review the classes used by the level builder and ensure they sync with the Game Design as per Dr. Schaub's instructions
+* Remember to upload the additional project files
