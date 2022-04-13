@@ -21,6 +21,7 @@ levelNumber
      entitiesOnScreen
          entityCoords
          entityType
+         entityHealth
      grid
      location
      screenLeft
