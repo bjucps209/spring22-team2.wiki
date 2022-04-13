@@ -38,7 +38,7 @@ Ex.
 * currentLevel = The world's currentLevel variable (int)
   * totalEnemies = the currentLevel's totalEnemies variable (int)
   * screens = the list of screens the level has (Screen[][])
-and so on...
+<br> and so on...
 <br>
 
 
