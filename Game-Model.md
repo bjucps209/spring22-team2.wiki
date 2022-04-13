@@ -10,6 +10,10 @@ Variables:
 * difficulty: integer equivalent of the selected difficulty
 * world: private static variable of the world
 * observer: Screenobserver used to update the view on every timer tick
+* isPaused: boolean value to indicate whether the game is paused
+* cheatMode: boolean value to indicate whether cheat mode is on
+
+
 
 Methods:
 
@@ -380,8 +384,9 @@ Variables:
 Methods:
 
 * Boss(): constructor for Boss
-* performAttack1(): executes its first attack
-* performAttack2(): executes its second attack 
+* performAttack1(): executes its first attack, overridden by each unique boss
+* performAttack2(): executes its second attack, overridden by each unique boss
+* performAttack3(): executes its third attack, overridden by each unique boss
 
 ## Pyramid
 Triangle Boss; inherits from boss
@@ -389,6 +394,7 @@ Triangle Boss; inherits from boss
 Methods:
 * performAttack1(): Overrides Boss method
 * performAttack2(): Overrides Boss method
+* performAttack3(): Overrides Boss method
 
 ## Cube
 Square Boss; inherits from boss
@@ -396,6 +402,7 @@ Square Boss; inherits from boss
 Methods:
 * performAttack1(): Overrides Boss method
 * performAttack2(): Overrides Boss method
+* performAttack3(): Overrides Boss method
 
 ## Dodecahedron
 Most powerful polyhedron Boss; inherits from boss
@@ -403,6 +410,7 @@ Most powerful polyhedron Boss; inherits from boss
 Methods:
 * performAttack1(): Overrides Boss method
 * performAttack2(): Overrides Boss method
+*performAttack3(): Overrides Boss method
 
 ## Circle
 Most powerful Boss; inherits from boss
@@ -410,6 +418,7 @@ Most powerful Boss; inherits from boss
 Methods:
 * performAttack1(): Overrides Boss method
 * performAttack2(): Overrides Boss method
+* performAttack3(): Overrides Boss method
 
 ## ProjectileType
 which type of projectile is created
@@ -476,6 +485,17 @@ Methods:
 * keyPressed(): uses keys to control player movement
 * CheckifOutOfBounds(): checks if the player has gone off screen, to call the next screen
 * performAttack(): called whenever the mouse is clicked, calls the performAttack() method of whatever item the player holds
+
+## PlayerState
+description of the player used in state machine
+
+Enums:
+
+* walking: the player is walking
+* attacking: the player is attacking
+* blocking: the player is blocking
+* dodging: the player is dodging
+* idle: the player is idle
 
 ## PlayerRelation
 Used by all enemies to determine where they are in relation to the player on the current screen
