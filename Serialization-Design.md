@@ -38,8 +38,8 @@ Ex.
 * currentLevel = The world's currentLevel variable (int)
   * totalEnemies = the currentLevel's totalEnemies variable (int)
   * screens = the list of screens the level has (Screen[][])
+and so on...
 <br>
-A small snippet from an example binary file would be the following:
 
 
 
