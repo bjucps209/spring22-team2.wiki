@@ -520,4 +520,4 @@ Recommended adjustments:
 * Check with Dr. Schaub about including indictors for visibility, variable types and method parameters/returns
 <br>
 4/12/22 | Paul Alger Recommended adjustments: <br>
-* Change Player to an instance variable in the World class
+ * Change Player to an instance variable in the World class
