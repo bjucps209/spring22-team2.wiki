@@ -3,7 +3,7 @@ Each object will have it's own serialize/deserialize method to read/write data f
 The binary file will be saved with the following format/order: <br>
 ```
 currentLevel
- totalEnemies
+difficulty
  screens
    entities
  currentScreen
@@ -21,17 +21,7 @@ Ex.
 <br>
 A small snippet from an example binary file would be the following:
 
-```
-//SaveGame.dat
 
-1
- 7
- screen1
-   {entity1 , entity2, ... }
- 2
- 3
- 4
-```
 
 Save/load file implementations
 * [Serialize Test Class](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/SerializeTest.java)
