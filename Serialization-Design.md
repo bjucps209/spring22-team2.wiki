@@ -4,12 +4,32 @@ The binary file will be saved with the following format/order: <br>
 ```
 currentLevel
 difficulty
- screens
-   entities
- currentScreen
- currentRow
- currentCol
-...and so on
+
+playerInventory
+playerEquippedItem
+playerArmor
+Strength
+Speed
+Health
+
+levelNumber
+  totalEnemies
+  currentScreen
+  currentRow
+  currentCol
+  screens
+     entitiesOnScreen
+         entityCoords
+         entityType
+     grid
+     location
+     screenLeft
+     screenRight
+     screenUp
+     screenDown
+
+  
+
 ```
 Where each variable corresponds to the variables of the object:
 <br>
