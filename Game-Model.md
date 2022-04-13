@@ -123,9 +123,7 @@ Used by model to represent hitboxes for attacking and collisions
 Enums:
 
 * empty: nothing occupies this cell
-* rock: a rock occupies this cell
-* tree: a tree occupies this cell
-* plant: a plant occupies this cell
+* obstacle: an obstacle inhabits this cell
 * enemy: an enemy occupies this cell
 
 ## Direction
@@ -137,22 +135,6 @@ enums:
 * down: object faces down
 * right: object faces right
 * left: object faces left
-
-## Obstacle
-used by View to display obstacles from the model to itself
-
-Variables:
-
-* row: row location in the screen's grid
-* col: column location in the screen's grid
-* type: Cell type of the cell
-
-Methods:
-
-* Obstacle(): constructor of obstacle
-* getX(): returns X interpretation of col
-* getY(): returns Y interpretation of row
-* getImage(): returns Image interpretation of type
 
 ## Coordinates
 * Utilized by all entities to represent their location within their home screen
