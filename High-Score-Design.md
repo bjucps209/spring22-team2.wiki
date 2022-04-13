@@ -15,3 +15,4 @@ The classes can be found below:
 # Design Review
 2022/04/12 
 Paul Alger
+* No specific recommendations for current phase of the design
