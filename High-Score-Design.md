@@ -12,7 +12,6 @@ The classes can be found below:
 * [HighScoreManager Class](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/HighScoreManager.java) 
 * [HighScore Test Class](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/HighScoreTest.java)
 
-# Design Review
+# Design Review | Paul Alger
 2022/04/12 
-Paul Alger
 * No specific recommendations for current phase of the design
