@@ -27,4 +27,6 @@ Save/load file implementations
 * [Serialize Test Class](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/SerializeTest.java)
 * [World Class](https://github.com/bjucps209/spring22-team2/blob/main/Cutting%20Corners/src/model/World.java)
 
-
+# Design Review
+2022/04/12 Ethan Collins Recommended adjustments:
+* Note the use of planned recursive serialization for objects with instance variables of other objects.
