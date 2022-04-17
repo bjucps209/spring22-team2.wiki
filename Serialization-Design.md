@@ -1,7 +1,7 @@
 The file format we will use for saving the state of the game and all it's components will be a binary file. <br>
-Each object will have it's own serialize/deserialize method to read/write data from/to a binary file. <br> <br>
+Each object will have it's own serialize/deserialize method to read/write data from/to a binary file. <br>
 
-**Note:** The world instance will have save/load methods that call the player serialize methods and the levels serialize methods.  Which will recursively call every objects serialize method as needed to save an entire game state.
+**Note:** The world instance will have save/load methods that call the player serialize methods and the level serialize methods.  Which will recursively call every objects serialize method as needed to save an entire game state. <br>
 
 The binary file will be saved with the following format/order: <br>
 ```
