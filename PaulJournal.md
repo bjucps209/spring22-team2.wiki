@@ -6,7 +6,7 @@ Total Hours: **5:20**
 | 4/1/22 | :15 | Cloned repo/compiled code|
 | 4/8/22 | 2:00 | Added save/load methods  |
 | 4/8/22 | 1:00 |  Serialization design wiki |
-| 4/12/22 | 1:30 | Added serialize/deserialize methods <br> Added to unit tests |
+| 4/12/22 | 1:30 | Added serialize/deserialize method declarations <br> Added to unit tests |
 |     |      |     |
 |     |      |     |
 |     |      |     |
