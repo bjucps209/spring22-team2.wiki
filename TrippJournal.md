@@ -10,3 +10,5 @@
 |April 10|Multi-Screen Movement|2.5 Hours|
 |April 10|Enemy Movement|1.5 Hours|
 |April 12|Game Model Wiki Page|4 Hours|
+|April 17|Enemy Movement|3 Hours|
+|April 17|Player Attacking|5 Hours|
