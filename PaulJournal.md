@@ -9,5 +9,5 @@ Total Hours: **9:50**
 | 4/12/22 | 1:30 | Added serialize/deserialize method declarations <br> Added to unit tests |
 | 4/16/22  | 2:30  | Added serialize()/deserialize() code   |
 | 4/16/22 |  2:00 | Serialization coding  |
-|     |      |     |
+| 4/17/22 | 1:00 | Worked on Serialize Test Bugs (after Alpha deadline)  |
 |     |      |     |
