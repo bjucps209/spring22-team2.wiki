@@ -12,17 +12,18 @@
 |Fully Functional Help Screen|Required|Ethan Collins|Done with some bugs|
 |Fully Functional Settings Screen|Required|Ethan Collins|Done|
 |Fully Functional High Score Screen|Required|Ethan Collins|one|
-|Scoring System|Required|Tripp Lawrence|Not Done|
 |Base Map|Required|Tripp Lawrence|Done|
 |Multi-Screen Movement|Required|Tripp Lawrence|Done|
 |Dynamic Entities|Required|Tripp Lawrence|Done|
-|Basic Attacking|Required|Tripp Lawrence|Done|
-|Serialization Implemented and Passing Unit Tests|Required|Paul Alger|Done|
+|Basic Attacking|Required|Tripp Lawrence|Partially Done|
+|Serialization Implemented|Required|Paul Alger|Done|
 
 # Beta  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
+|Serialization Passing Unit Tests|Required|Paul Alger|Not Done|
 |Sound effects|Required|Tripp Lawrence|Not Done|
+|Scoring System|Required|Tripp Lawrence|Not Done|
 |A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Level Designer|Required|Seth Meyer|Partially Done|
 |Advanced Attacking|Required|Ethan Collins|Not Done|
