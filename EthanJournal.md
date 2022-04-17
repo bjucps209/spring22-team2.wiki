@@ -1,6 +1,6 @@
 # A record of my contributions:
 
-## Current Time Spent: 20hrs 55 min
+## Current Time Spent: 25hrs 20 min
 
 ## 2022/03/31:
 * 1hr 15 min spent coding auxiliary screens
@@ -28,3 +28,7 @@
 
 ## 2022/04/10
 * 3hrs 20min spent adding functionality to title screen buttons
+## 2022/04/14
+* 3hrs 5min spent adding screen titles, credits and esc button functionality
+## 2022/04/16
+* 1hr 20min spent attempting to add control gifs
