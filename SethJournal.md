@@ -11,5 +11,9 @@
 |4/9/2022 | Worked on Screens | 30-40 min |
 |4/11/2022 | Panes | 30-40 min |
 |4/12/2022 | Pane Management | 30 min |
-|4/13/22 | Model Objects and such | 2-3 hours |
-| Total| | 8-9 hours |
+|4/13/22 | Model Objects and such | 3 hours |
+|4/13/22 | Screen Management | 140 min |
+|4/15/22 | Minor Screen Management Progress | 30 min |
+|4/17/22 | Finished Screen Management, fixed bugs | 2.66 hr 
+ 
+| Total| | 14.5 hours |
