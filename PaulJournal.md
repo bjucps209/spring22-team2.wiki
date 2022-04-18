@@ -1,5 +1,5 @@
 ## Time Log: <br>
-Total Hours: **9:50**
+Total Hours: **12:45**
 | Date: | Time Spent: (hrs) | Topic: |
 |:----------:|:----------:|:---------:|
 | 3/31/22 | :35  | Discussed Roles |
