@@ -15,5 +15,4 @@
 |4/13/22 | Screen Management | 140 min |
 |4/15/22 | Minor Screen Management Progress | 30 min |
 |4/17/22 | Finished Screen Management, fixed bugs | 2.66 hr 
- 
 | Total| | 14.5 hours |
