@@ -9,7 +9,7 @@
 |---|-------------|---|---|
 |Fully Functional Title Screen|Required|Ethan Collins|Done|
 |Fully Functional About Screen|Required|Ethan Collins|Done|
-|Fully Functional Help Screen|Required|Ethan Collins|Done with some bugs|
+|Fully Functional Help Screen|Required|Ethan Collins|Done|
 |Fully Functional Settings Screen|Required|Ethan Collins|Done|
 |Fully Functional High Score Screen|Required|Ethan Collins|one|
 |Base Map|Required|Tripp Lawrence|Done|
