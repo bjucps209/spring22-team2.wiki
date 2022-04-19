@@ -13,6 +13,8 @@
 |4/12/2022 | Pane Management | 30 min |
 |4/13/22 | Model Objects and such | 3 hours |
 |4/13/22 | Screen Management | 140 min |
+|4/14/22 | Screens Management | 40 min |
 |4/15/22 | Minor Screen Management Progress | 30 min |
-|4/17/22 | Finished Screen Management, fixed bugs | 2.66 hr 
-| Total| | 14.5 hours |
+|4/17/22 | Finished Screen Management, fixed bugs | 2.66 hr  |
+|4/18/22 | Object planning, GUI layout planning | 1 hr 30 min |
+| Total| | 16.1 hours |
