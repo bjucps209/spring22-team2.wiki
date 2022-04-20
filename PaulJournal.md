@@ -1,8 +1,8 @@
 ## Time Log: <br>
-Total Hours: **12:45**
+Total Hours: **16:15**
 | Date: | Time Spent: (hrs) | Topic: |
 |:----------:|:----------:|:---------:|
-| 3/31/22 | :35  | Discussed Roles |
+| 3/31/22 | :30  | Discussed Roles |
 | 4/1/22 | :15 | Cloned repo/compiled code|
 | 4/8/22 | 2:00 | Added save/load methods  |
 | 4/8/22 | 1:00 |  Serialization design wiki |
@@ -11,3 +11,5 @@ Total Hours: **12:45**
 | 4/16/22 |  2:00 | Serialization coding  |
 | 4/17/22 | 1:00 | Worked on Serialize Test Bugs |
 | 4/18/22 | 2:00 | Basic serialization work/debugging <br> Changed deserialize methods to factory  |
+| 4/19/22 | 2:00 | Finished up factory methods |
+| 4/20/22 | 1:30 | Fixed Bugs |
