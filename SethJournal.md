@@ -17,4 +17,5 @@
 |4/15/22 | Minor Screen Management Progress | 30 min |
 |4/17/22 | Finished Screen Management, fixed bugs | 2.66 hr  |
 |4/18/22 | Object planning, GUI layout planning | 1 hr 30 min |
-| Total| | 16.1 hours |
+|4/19/22 | Figuring out what I'm doing | 117 min |
+| Total| | 18.3 hours |
