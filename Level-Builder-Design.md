@@ -5,9 +5,10 @@ The Level builder will allow the user to define object, entity, and item locatio
 The primary model classes include:
 * [DataManager (main)](https://github.com/bjucps209/spring22-team2/blob/main/CCLvLBuilder/src/Model/DataManager.java)
 * [CCLvLFileReader](https://github.com/bjucps209/spring22-team2/blob/main/CCLvLBuilder/src/Model/CCLvLFileReader.java)
+* [Level](https://github.com/bjucps209/spring22-team2/blob/main/CCLvLBuilder/src/Model/Level.java)
 * [Screen](https://github.com/bjucps209/spring22-team2/blob/main/CCLvLBuilder/src/Model/Screen.java)
-* [LvLObject (parent)](https://github.com/bjucps209/spring22-team2/blob/main/CCLvLBuilder/src/Model/LvLObject.java)
-* [Obstacle](https://github.com/bjucps209/spring22-team2/blob/main/CCLvLBuilder/src/Model/Obstacle.java)
+* [LvLObject](https://github.com/bjucps209/spring22-team2/blob/main/CCLvLBuilder/src/Model/LvLObject.java)
+
 
 **Current Save File Design:**
 ```
