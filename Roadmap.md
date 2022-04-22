@@ -22,11 +22,11 @@
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
 |Serialization Passing Unit Tests|Required|Paul Alger|Not Done|
-|Sound effects|Required|Tripp Lawrence|Not Done|
+|Sound effects|Required|Tripp Lawrence|Partially Done|
 |Scoring System|Required|Tripp Lawrence|Not Done|
 |A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Level Designer|Required|Seth Meyer|Partially Done|
-|Advanced Attacking|Required|Ethan Collins|Not Done|
+|Advanced Attacking|Required|Ethan Collins|Partially Done|
 |Boss Fights|Required|Tripp Lawrence/Ethan Collins|Not Done|
 |Collisions|Required|Tripp Lawrence|Not Done|
 |Powerups|Required|Tripp Lawrence|Not Done|
