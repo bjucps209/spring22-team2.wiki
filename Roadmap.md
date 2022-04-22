@@ -11,7 +11,7 @@
 |Fully Functional About Screen|Required|Ethan Collins|Done|
 |Fully Functional Help Screen|Required|Ethan Collins|Done|
 |Fully Functional Settings Screen|Required|Ethan Collins|Done|
-|Fully Functional High Score Screen|Required|Ethan Collins|one|
+|Fully Functional High Score Screen|Required|Ethan Collins|Done|
 |Base Map|Required|Tripp Lawrence|Done|
 |Multi-Screen Movement|Required|Tripp Lawrence|Done|
 |Dynamic Entities|Required|Tripp Lawrence|Done|
