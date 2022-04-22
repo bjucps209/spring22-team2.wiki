@@ -15,7 +15,7 @@
 |Base Map|Required|Tripp Lawrence|Done|
 |Multi-Screen Movement|Required|Tripp Lawrence|Done|
 |Dynamic Entities|Required|Tripp Lawrence|Done|
-|Basic Attacking|Required|Tripp Lawrence|Partially Done|
+|Basic Attacking|Required|Tripp Lawrence|Done|
 |Serialization Implemented|Required|Paul Alger|Done|
 
 # Beta  
