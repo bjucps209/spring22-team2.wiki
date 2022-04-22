@@ -36,7 +36,7 @@
 # Release Candidate  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
-|Animated Combat|Required|Tripp Lawrence/Ethan Collins|Not Done|
+|Animated Combat|Required|Tripp Lawrence/Ethan Collins|Partially Done|
 |All Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Hidden Levels|Not Required|Seth Meyer/Ethan Collins|Not Done|
 |Easter Eggs|Optional|Tripp Lawrence/Seth Meyer|Not Done|
