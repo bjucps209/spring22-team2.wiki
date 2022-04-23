@@ -15,3 +15,4 @@
 |April 20|Player Appearance in Movement and Attack|2.5 Hours|
 |April 22|Player and Enemy Healthbars|1.5 Hours|
 |April 23|Obstacle Collisions|2.5 Hours|
+|April 23|Inventory and Powerups|1.5 Hours|
