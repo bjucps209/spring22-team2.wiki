@@ -18,5 +18,6 @@
 |4/17/22 | Finished Screen Management, fixed bugs | 2.66 hr  |
 |4/18/22 | Object planning, GUI layout planning | 1 hr 30 min |
 |4/19/22 | Figuring out what I'm doing | 117 min |
-|4/20/22 | Model obj creation, obj Btn Stuff | 4.2 hours | 
-| Total| | 22.5 hours |
+|4/20/22 | Model obj creation, obj Btn Stuff | 4.2 hours |
+|4/21/22 | Performed particular particularities | 4.4 hours |
+| Total| | 26.9 hours |
