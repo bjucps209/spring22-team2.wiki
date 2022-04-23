@@ -28,7 +28,7 @@
 |Level Designer|Required|Seth Meyer|Partially Done|
 |Advanced Attacking|Required|Ethan Collins|Partially Done|
 |Boss Fights|Required|Tripp Lawrence/Ethan Collins|Not Done|
-|Collisions|Required|Tripp Lawrence|Not Done|
+|Collisions|Required|Tripp Lawrence|Done|
 |Powerups|Required|Tripp Lawrence|Not Done|
 |Multiple Enemies|Required|Ethan Collins|Not Done|
 |Functional Serialization|Required|Paul Alger|Not Done|
