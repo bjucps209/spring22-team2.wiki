@@ -23,7 +23,7 @@
 |---|-------------|---|---|
 |Serialization Passing Unit Tests|Required|Paul Alger|Not Done|
 |Sound effects|Required|Tripp Lawrence|Partially Done|
-|Scoring System|Required|Tripp Lawrence|Not Done|
+|Scoring System|Required|Tripp Lawrence|Done|
 |A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Level Designer|Required|Seth Meyer|Partially Done|
 |Advanced Attacking|Required|Ethan Collins|Partially Done|
@@ -41,7 +41,7 @@
 |Hidden Levels|Not Required|Seth Meyer/Ethan Collins|Not Done|
 |Easter Eggs|Optional|Tripp Lawrence/Seth Meyer|Not Done|
 |Enemy Movement Through Screens|Not Required|Tripp Lawrence|Not Done|
-|Unlockable Skills|Not Required|Ethan Collins|Not Done|
+|Unlockable Skills|Not Required|Tripp lawrence/Ethan Collins|Not Done|
 |Collectible Items|Not Required|Tripp Lawrence/Seth Meyer/Ethan Collins|Not Done|
 
 # Final Release  
