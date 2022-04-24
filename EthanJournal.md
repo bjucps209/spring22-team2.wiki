@@ -34,3 +34,9 @@
 * 1hr 20min spent attempting to add control gifs
 ## 2022/04/19
 * 35 min spent finishing auxiliary screens
+## 2022/04/20
+* 4hrs 15min spent working on player combat
+## 2022/04/21
+* 1hr 25min spent adding combat animations
+## 2022/04/23
+* 3hrs 5 min spent adding a boss
