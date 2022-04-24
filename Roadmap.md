@@ -27,7 +27,7 @@
 |A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Level Designer|Required|Seth Meyer|Partially Done|
 |Advanced Attacking|Required|Tripp Lawrence|Done|
-|Boss Fights|Required|Tripp Lawrence/Ethan Collins|Not Done|
+|Boss Fights|Required|Ethan Collins|Done|
 |Collisions|Required|Tripp Lawrence|Done|
 |Multiple Enemies|Required|Ethan Collins|Not Done|
 |Functional Serialization|Required|Paul Alger|Not Done|
