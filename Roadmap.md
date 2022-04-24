@@ -30,7 +30,7 @@
 |Boss Fights|Required|Ethan Collins|Done|
 |Collisions|Required|Tripp Lawrence|Done|
 |Multiple Enemies|Required|Ethan Collins/Tripp Lawrence|Done|
-|Functional Serialization|Required|Paul Alger|Partially/Close|
+|Functional Serialization|Required|Paul Alger|Done (few bugs)|
 
 # Release Candidate  
 |Feature|Type|Assignee|Status|
