@@ -26,10 +26,9 @@
 |Scoring System|Required|Tripp Lawrence|Done|
 |A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Level Designer|Required|Seth Meyer|Partially Done|
-|Advanced Attacking|Required|Tripp Lawrence|Partially Done|
+|Advanced Attacking|Required|Tripp Lawrence|Done|
 |Boss Fights|Required|Tripp Lawrence/Ethan Collins|Not Done|
 |Collisions|Required|Tripp Lawrence|Done|
-|Powerups|Required|Tripp Lawrence|Not Done|
 |Multiple Enemies|Required|Ethan Collins|Not Done|
 |Functional Serialization|Required|Paul Alger|Not Done|
 
@@ -37,6 +36,7 @@
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
 |Animated Combat|Required|Tripp Lawrence/Ethan Collins|Partially Done|
+|Powerups|Required|Tripp Lawrence|Partially Done|
 |All Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Hidden Levels|Not Required|Seth Meyer/Ethan Collins|Not Done|
 |Easter Eggs|Optional|Tripp Lawrence/Seth Meyer|Not Done|
