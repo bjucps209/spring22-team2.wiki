@@ -1,5 +1,5 @@
 ## Time Log: <br>
-Total Hours: **19:15**
+Total Hours: **20:15**
 | Date: | Time Spent: (hrs) | Topic: |
 |:----------:|:----------:|:---------:|
 | 3/31/22 | :30  | Discussed Roles |
@@ -15,3 +15,4 @@ Total Hours: **19:15**
 | 4/20/22 | 1:30 | Fixed Bugs |
 | 4/21/22 | 1:00 | Worked on initializing game from load |
 | 4/23/22 | 2:00 | Coding work on loading from save file | 
+| 4/23/22 | 1:00 | Bug fixing |
