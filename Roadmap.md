@@ -25,7 +25,7 @@
 |Sound effects|Required|Ethan Collins|Partially Done|
 |Scoring System|Required|Tripp Lawrence|Done|
 |A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
-|Level Designer|Required|Seth Meyer|Partially Done|
+|Level Designer|Required|Seth Meyer|Done|
 |Advanced Attacking|Required|Tripp Lawrence|Done|
 |Boss Fights|Required|Ethan Collins|Done|
 |Collisions|Required|Tripp Lawrence|Done|
