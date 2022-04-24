@@ -21,12 +21,12 @@
 # Beta  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
-|Serialization Passing Unit Tests|Required|Paul Alger|Not Done|
-|Sound effects|Required|Tripp Lawrence|Partially Done|
+|Serialization Passing Unit Tests|Required|Paul Alger|Done|
+|Sound effects|Required|Ethan Collins|Partially Done|
 |Scoring System|Required|Tripp Lawrence|Done|
 |A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Level Designer|Required|Seth Meyer|Partially Done|
-|Advanced Attacking|Required|Ethan Collins|Partially Done|
+|Advanced Attacking|Required|Tripp Lawrence|Partially Done|
 |Boss Fights|Required|Tripp Lawrence/Ethan Collins|Not Done|
 |Collisions|Required|Tripp Lawrence|Done|
 |Powerups|Required|Tripp Lawrence|Not Done|
