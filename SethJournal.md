@@ -22,4 +22,4 @@
 |4/21/22 | Performed particular particularities | 4.4 hours |
 |4/22/22 | Finished Object placement and such | 5.3 hrs |
 |4/23/22 | Save/Load on LvLB done, LvLB functional | 7.4 hrs |
-| Total| | 39.61 hours |
+| Total| | 38 hours |
