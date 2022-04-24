@@ -13,3 +13,5 @@ Total Hours: **16:15**
 | 4/18/22 | 2:00 | Basic serialization work/debugging <br> Changed deserialize methods to factory  |
 | 4/19/22 | 2:00 | Finished up factory methods |
 | 4/20/22 | 1:30 | Fixed Bugs |
+| 4/21/22 | 1:00 | Worked on initializing game from load |
+| 4/23/22 | 2:00 | Coding work on loading from save file | 
