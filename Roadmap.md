@@ -29,7 +29,7 @@
 |Advanced Attacking|Required|Tripp Lawrence|Done|
 |Boss Fights|Required|Ethan Collins|Done|
 |Collisions|Required|Tripp Lawrence|Done|
-|Multiple Enemies|Required|Ethan Collins|Not Done|
+|Multiple Enemies|Required|Ethan Collins/Tripp Lawrence|Done|
 |Functional Serialization|Required|Paul Alger|Not Done|
 
 # Release Candidate  
