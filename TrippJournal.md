@@ -16,3 +16,5 @@
 |April 22|Player and Enemy Healthbars|1.5 Hours|
 |April 23|Obstacle Collisions|2.5 Hours|
 |April 23|Inventory and Powerups|1.5 Hours|
+|April 23|Damage Indicators|1 Hour|
+|April 23|Damage Physics|30 Minutes|
