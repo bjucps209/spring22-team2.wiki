@@ -60,8 +60,8 @@ A large portion of the assets were designed by Ethan Collins. The full collectio
 ## Point System:
 Points are granted for defeating enemies and based on the time taken to finish each level.
 Each different form of enemy will reward the player with a different number of points.
-Square: 10pts
-Triangle: 15pts
+Triangle: 10pts
+Square: 15pts
 Hexagon: 20pts
 Octagon: 30pts
 Cube Boss: 100pts
