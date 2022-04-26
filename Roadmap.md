@@ -22,20 +22,20 @@
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
 |Serialization Passing Unit Tests|Required|Paul Alger|Done|
-|Sound effects|Required|Ethan Collins|Partially Done|
+|Sound effects|Required|Ethan Collins|Done|
 |Scoring System|Required|Tripp Lawrence|Done|
-|A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Level Designer|Required|Seth Meyer|Done|
 |Advanced Attacking|Required|Tripp Lawrence|Done|
 |Boss Fights|Required|Ethan Collins|Done|
 |Collisions|Required|Tripp Lawrence|Done|
 |Multiple Enemies|Required|Ethan Collins/Tripp Lawrence|Done|
 |Functional Serialization|Required|Paul Alger|Done (few bugs)|
+|Animated Combat|Required|Tripp Lawrence/Ethan Collins|Done|
 
 # Release Candidate  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
-|Animated Combat|Required|Tripp Lawrence/Ethan Collins|Partially Done|
+|A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Powerups|Required|Tripp Lawrence|Partially Done|
 |All Levels|Required|Seth Meyer/Ethan Collins|Not Done|
 |Hidden Levels|Not Required|Seth Meyer/Ethan Collins|Not Done|
