@@ -1,4 +1,4 @@
-# Total Time: 40.75 Hours
+# Total Time: 42.25 Hours
 
 |Date|Task Accomplished|Time Spent|
 |---|-------------|---|
@@ -21,4 +21,5 @@
 |April 23|Damage Indicators|1 Hour|
 |April 23|Damage Physics|30 Minutes|
 |April 25|Powerups Use|2 Hours|
-|April 26|Powerups Display|2.5 Hours|
+|April 26|Powerups Display|3 Hours|
+|April 27|Powerups Bug Fixes|1 Hour|
