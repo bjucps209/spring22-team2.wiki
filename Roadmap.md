@@ -35,10 +35,10 @@
 # Release Candidate  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
-|A few Levels|Required|Seth Meyer/Ethan Collins|Not Done|
-|Powerups|Required|Tripp Lawrence|Partially Done|
-|All Levels|Required|Seth Meyer/Ethan Collins|Not Done|
-|Hidden Levels|Not Required|Seth Meyer/Ethan Collins|Not Done|
+|A few Levels|Required|Ethan Collins|Done|
+|Powerups|Required|Tripp Lawrence|Done|
+|All Levels|Required|Ethan Collins|Done|
+|Hidden Level|Not Required|Ethan Collins|Done|
 |Easter Eggs|Optional|Tripp Lawrence/Seth Meyer|Not Done|
 |Enemy Movement Through Screens|Not Required|Tripp Lawrence|Not Done|
 |Unlockable Skills|Not Required|Tripp lawrence/Ethan Collins|Not Done|
