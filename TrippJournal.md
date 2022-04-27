@@ -20,3 +20,5 @@
 |April 23|Inventory and Powerups|1.5 Hours|
 |April 23|Damage Indicators|1 Hour|
 |April 23|Damage Physics|30 Minutes|
+|April 25|Powerups Use|2 Hours|
+|April 26|Powerups Display|2.5 Hours|
