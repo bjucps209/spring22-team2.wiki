@@ -19,4 +19,4 @@ Total Hours: **27:15**
 | 4/25/22 | 4:00 | Added serialize to bosses <br> Fixed bugs deep in code |
 | 4/26/22 | 2:00 | Finishing up serialization <br> fixing gui bugs |
 | 4/26/22 | :30 | Fixed a specific issue where the gui shifted when loaded from file |
-| 4/26/22 | 1:00 | worked on saving screens adjacent to each other |
+| 4/26/22 | 2:00 | worked on saving screens adjacent to each other (still buggy) |
