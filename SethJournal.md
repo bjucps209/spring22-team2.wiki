@@ -23,4 +23,5 @@
 |4/22/22 | Finished Object placement and such | 5.3 hrs |
 |4/23/22 | Save/Load on LvLB done, LvLB functional | 7.4 hrs |
 |4/26/22 | debugging mostly | 2 hrs |
-| Total| | 40.5 hours |
+|4/27/22 | idk anymore | 4 hrs |
+| Total| | 45.5 hours |
