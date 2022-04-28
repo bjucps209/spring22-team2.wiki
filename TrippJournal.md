@@ -1,4 +1,4 @@
-# Total Time: 42.25 Hours
+# Total Time: 48.25 Hours
 
 |Date|Task Accomplished|Time Spent|
 |---|-------------|---|
