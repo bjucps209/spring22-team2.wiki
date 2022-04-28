@@ -8,8 +8,6 @@ Welcome to the world of Cutting Corners, a top-down pseudo-RPG fighter game. Gui
 Each level will consist of a map with many segments (an example is included below). Each new segment of the map will contain some enemies which can be fought using the mouse or avoided, as well as obstacles which will block player movement. One of the segments on each level will contain a boss (depicted below in static and attacking forms), which once defeated will grant access to the next level. Points and experience are granted from defeating enemies (depicted below), and when enough experience is earned, skill points are awarded, which may be spent on unlocking new skills.
 ## Pausing
 The player may pause the game at any moment. This will freeze all entities in place and bring up the pause menu. From there the user may resume the game, save and exit or exit without saving, by selecting the respective buttons.
-## Inventory System
-The player may open their inventory at any time, this will display all of their collected items and allow them to equip a weapon, a piece of armor, and a consumable item. These will function as the player's main form of interacting with enemies, and will adjust they player's speed, strength or health, at varying rates depending on which items are equipped.
 ## Levels 
 There will be 4 levels automatically loaded into the game as the default campaign.
 * A level set in caveman times with exclusively square enemies, which will contain the cube boss at the end.
@@ -43,7 +41,7 @@ There will be 4 levels automatically loaded into the game as the default campaig
 ![octagon](https://user-images.githubusercontent.com/98173710/162552207-c628afc0-aa44-4528-9f4d-ebea1d9ae17a.png)
 
 ## Death:
-When the player reaches 0 Health, the will die and be sent back to the beginning of the game. If their current score is higher than the lowest score saved in the high scores, they will be prompted to enter their name to add their score to the high scores list, despite not having completed the game.
+When the player reaches 0 Health, they will die. If their current score is higher than the lowest score saved in the high scores, they will be prompted to enter their name to add their score to the high scores list, despite not having completed the game.
 
 ## Assets:
 A large portion of the assets were designed by Ethan Collins. The full collection can be found below.
