@@ -1,5 +1,5 @@
 ## Time Log: <br>
-Total Hours: **33:15**
+Total Hours: **35:15**
 | Date: | Time Spent: (hrs) | Topic: |
 |:----------:|:----------:|:---------:|
 | 3/31/22 | :30  | Discussed Roles |
@@ -20,4 +20,5 @@ Total Hours: **33:15**
 | 4/26/22 | 2:00 | Finishing up serialization <br> fixing gui bugs |
 | 4/26/22 | :30 | Fixed a specific issue where the gui shifted when loaded from file |
 | 4/26/22 | 2:00 | worked on saving screens adjacent to each other (still buggy) |
-| 4/27/22 | 5:00 | Worked on saving screens adjacent to each other <br> Documented release on Github <br> Made file headers and method comments |
+| 4/27/22 | 4:00 | Worked on saving screens adjacent to each other <br> Documented release on Github <br> Made file headers and method comments |
+| 4/27/22 | 2:00 | Documented on Github <br> Recorded gameplay and level builder <br> updated README |
