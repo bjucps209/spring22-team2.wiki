@@ -23,3 +23,8 @@
 |April 25|Powerups Use|2 Hours|
 |April 26|Powerups Display|3 Hours|
 |April 27|Powerups Bug Fixes|1 Hour|
+|April 27|Fixed Death Bug|1 Hour|
+|April 27|Added Powerups to the World|2 Hours|
+|April 27|Added Enemies to Secret Level|1 Hour|
+|April 27|Fixed Powerup Bugs|30 Minutes|
+|April 27|Commented on Methods in World|1.5 Hours|
