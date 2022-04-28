@@ -1,6 +1,6 @@
 # A record of my contributions:
 
-## Current Time Spent: 45hrs 45 min
+## Current Time Spent: 50hrs
 
 ## 2022/03/31:
 * 1hr 15 min spent coding auxiliary screens
@@ -44,3 +44,5 @@
 * 5hrs 20min spent adding a second level and second boss
 ## 2022/04/26
 * 5hrs 45min spent making more levels/bosses/hidden level functionality/difficulty levels
+## 2022/04/27
+* 4hrs 15min spent fixing final bugs
