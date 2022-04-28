@@ -8,6 +8,8 @@ Welcome to the world of Cutting Corners, a top-down pseudo-RPG fighter game. Gui
 Each level will consist of a map with many segments (an example is included below). Each new segment of the map will contain some enemies which can be fought using the mouse or avoided, as well as obstacles which will block player movement. One of the segments on each level will contain a boss (depicted below in static and attacking forms), which once defeated will grant access to the next level. Points and experience are granted from defeating enemies (depicted below), and when enough experience is earned, skill points are awarded, which may be spent on unlocking new skills.
 ## Pausing
 The player may pause the game at any moment. This will freeze all entities in place and bring up the pause menu. From there the user may resume the game, save and exit or exit without saving, by selecting the respective buttons.
+## Inventory System
+The player may open their inventory at any time, this will display all of their collected items and allow them to equip a weapon, a piece of armor, and a consumable item. These will function as the player's main form of interacting with enemies, and will adjust they player's speed, strength or health, at varying rates depending on which items are equipped.
 ## Levels 
 There will be 4 levels automatically loaded into the game as the default campaign.
 * A level set in caveman times with exclusively square enemies, which will contain the cube boss at the end.
@@ -41,16 +43,17 @@ There will be 4 levels automatically loaded into the game as the default campaig
 ![octagon](https://user-images.githubusercontent.com/98173710/162552207-c628afc0-aa44-4528-9f4d-ebea1d9ae17a.png)
 
 ## Death:
-When the player reaches 0 Health, they will die and be sent back to the beginning of the game. If their current score is higher than the lowest score saved in the high scores, they will be prompted to enter their name to add their score to the high scores list, despite not having completed the game.
+When the player reaches 0 Health, the will die and be sent back to the beginning of the game. If their current score is higher than the lowest score saved in the high scores, they will be prompted to enter their name to add their score to the high scores list, despite not having completed the game.
 
 ## Assets:
 A large portion of the assets were designed by Ethan Collins. The full collection can be found below.
 [Media File](https://github.com/bjucps209/spring22-team2/tree/main/Cutting%20Corners/src/media)
 
 ## Basic Controls:
-* The ESC key will pause the game.
+* The ESC key will pause the game and exit the inventory if it is open.
+* The I key will open up the player's inventory.
 * The WASD keys will move that player in the up, left, down and right directions respectively.
-* The Spacebar will use the potion/powerup on the ground.
+* The Spacebar will use the currently equipped item. 
 * Left clicking will cause the player to attack with the currently held weapon.
 * Moving the mouse will cause the player to aim in the direction of the cursor.
 
@@ -67,6 +70,20 @@ Dodecahedron Boss: 200pts
 Secret Boss: 500pts
 
 An unseen timer will also be running as the player plays the game. The timer will start at 15 minutes and be reset at the start of each level. The player will earn 10 points for each minute left on the timer when they finish the current level, to a maximum of 100pts for finishing the level in 5 minutes or less.
+
+## Experience
+Experience is only granted for defeating enemies, and is awarded at 1/10th of the rate of points. (ie 1xp for square, 1.5xp for triangle, etc.) Once a player reaches 100xp they will gain a skill level, and their experience will be reset to zero. Skill points may be spent to unlock a new skill. The current unlockable skills would be:
+* Dodging, which would allow the player to make a quick movement in one direction, while being immune to damage for a short time.
+* Blocking, which would make the player immune to damage for a longer time than dodging, but would heavily slow their movement.
+Other skills may be added at a later stage.
+
+## Difficulty Levels:
+Before the game starts the player may select a difficulty level from the options available in the settings menu of the title screen.
+This will determine how much damage is done by each enemy as well as the speed and health of each enemy. The default difficulty is 'Normal'.
+It will scale as follows:
+* Easy - Enemy speed, strength and health is reduced by half.
+* Normal - Enemy speed, strength and health is set to their respective standard rates.
+* Hard - Enemy speed, strength and health is increased by 50%.
 
 ## Cheat Mode:
 Cheat mode may be activated in the settings menu of the title screen, by checking the box labeled 'Cheat Mode'
