@@ -47,4 +47,4 @@
 # Final Release  
 |Feature|Type|Assignee|Status|
 |---|-------------|---|---|
-|Bug Fixes|Required|Everyone|Not Done|
+|Bug Fixes|Required|Everyone|Done|
